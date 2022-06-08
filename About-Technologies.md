@@ -10,7 +10,7 @@ For user panel used MVC arch for developing
 For admin panel used razor pages technology
 
 ## Front-End
-For front-end section used HTML , CSS , JS , JQuery
+For front-end section used HTML , CSS , JS , JQuery , bootstrap
 
 ## Database
 For database of this application , used Microsoft SQL Server
